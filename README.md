@@ -24,6 +24,6 @@ CSE4330 final project
 - B 버튼: 입력 방식(Button/Wrist/Arm) 변환
 ## 진행 순서
 동작 범위 설정->튜토리얼(작은 별)->본 게임. 판정 창은 오차 약 0.15초.
-## 로
-플레이마다 판정과 손ㅁㄴㅇㄹ 위치 로그를 저장한다 (`Application.persistentDataPath`).
-실험 참가자는 P02~P07 번호로만 구분한다.
+## 로그
+플레이마다 판정과 손 위치 로그를 저장한다(`Application.persistentDataPath`).
+실험 참가자는 P02~P07 번호로 구분한다.
